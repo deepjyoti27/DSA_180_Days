@@ -1816,3 +1816,126 @@ This is one of the most common patterns in coding interviews and competitive pro
 ### Progress: 15 / 180 Days Completed 🚀
 
 **Consistency, logic building, and problem-solving — one day at a time.**
+
+# Day 16 – Max Consecutive Ones III 🔥
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 1004
+
+**Problem Name:** Max Consecutive Ones III
+
+**Difficulty:** Medium
+
+**Topic:** Array, Sliding Window
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Max Consecutive Ones III**
+
+https://leetcode.com/problems/max-consecutive-ones-iii/
+
+---
+
+## Problem Understanding
+
+You are given a binary array `nums` and an integer `k`.
+
+You can flip at most `k` zeros into ones.
+
+Your task is to find the maximum number of consecutive 1s possible after performing at most `k` flips.
+
+### Example
+
+```text
+nums = [1,1,1,0,0,0,1,1,1,1,0]
+k = 2
+
+Output = 6
+```
+
+---
+
+## Approach: Sliding Window
+
+Use two pointers to maintain a window that contains at most `k` zeros.
+
+- Expand the window by moving the right pointer.
+- Count the zeros inside the window.
+- If zeros become greater than `k`, shrink the window from the left.
+- Keep track of the maximum valid window size.
+
+---
+
+## Important Concepts Learned
+
+- Variable Size Sliding Window
+- Two Pointer Technique
+- Window Expansion and Shrinking
+- Counting Elements Inside a Window
+- Maximizing Subarray Length
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Each element is visited at most twice.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only constant extra space is used.
+
+---
+
+## Key Learning
+
+Today I learned how to solve variable-size Sliding Window problems. Instead of actually flipping zeros, I tracked the number of zeros in the current window and maintained a valid window containing at most `k` zeros. This helped me find the longest possible subarray efficiently in O(n) time.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Longest Subarray
+- At Most K Changes
+- At Most K Zeros
+- Maximum Consecutive Elements
+
+Think:
+
+```text
+Variable Size Sliding Window
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+### Progress: 16 / 180 Days Completed 🚀
+
+**Fixed-size windows taught us how to slide. Variable-size windows teach us when to expand and when to shrink.**

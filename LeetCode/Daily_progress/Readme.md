@@ -1939,3 +1939,142 @@ Variable Size Sliding Window
 ### Progress: 16 / 180 Days Completed 🚀
 
 **Fixed-size windows taught us how to slide. Variable-size windows teach us when to expand and when to shrink.**
+
+
+# Day 17 – Longest Subarray of 1's After Deleting One Element 🚀
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 1493
+
+**Problem Name:** Longest Subarray of 1's After Deleting One Element
+
+**Difficulty:** Medium
+
+**Topic:** Array, Sliding Window
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Longest Subarray of 1's After Deleting One Element**
+
+https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/
+
+---
+
+## Problem Understanding
+
+You are given a binary array `nums`.
+
+You must delete exactly one element from the array.
+
+Return the length of the longest non-empty subarray containing only 1's after deleting one element.
+
+### Example
+
+```text
+nums = [1,1,0,1]
+
+Delete 0
+
+Result = [1,1,1]
+
+Output = 3
+```
+
+---
+
+## Approach: Sliding Window
+
+Maintain a sliding window containing at most one zero.
+
+- Expand the window using the right pointer.
+- Count the number of zeros in the current window.
+- If the number of zeros becomes greater than one, shrink the window from the left.
+- Since one element must be deleted, the effective length becomes:
+
+```text
+Window Size - 1
+```
+
+which is:
+
+```text
+right - left
+```
+
+---
+
+## Important Concepts Learned
+
+- Variable Size Sliding Window
+- Two Pointer Technique
+- Maintaining Window Constraints
+- Counting Special Elements
+- Longest Valid Subarray Problems
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Each element is processed at most twice.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only constant extra space is used.
+
+---
+
+## Key Learning
+
+Today I learned how to modify the Sliding Window pattern for problems involving deletions. By maintaining a window with at most one zero and treating that zero as the deleted element, I was able to efficiently find the longest valid subarray in O(n) time.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Delete one element
+- Longest subarray
+- Binary array
+- At most one exception
+
+Think:
+
+```text
+Variable Size Sliding Window
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+### Progress: 17 / 180 Days Completed 🚀
+
+**Every Sliding Window problem teaches a new condition. Day 17 teaches how to handle deletions while maintaining a valid window.**

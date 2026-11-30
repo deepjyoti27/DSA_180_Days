@@ -2078,3 +2078,142 @@ Variable Size Sliding Window
 ### Progress: 17 / 180 Days Completed 🚀
 
 **Every Sliding Window problem teaches a new condition. Day 17 teaches how to handle deletions while maintaining a valid window.**
+
+
+# Day 18 – Find the Highest Altitude ⛰️
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 1732
+
+**Problem Name:** Find the Highest Altitude
+
+**Difficulty:** Easy
+
+**Topic:** Array, Prefix Sum
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Find the Highest Altitude**
+
+https://leetcode.com/problems/find-the-highest-altitude/
+
+---
+
+## Problem Understanding
+
+A biker starts at altitude `0`.
+
+You are given an array `gain` where each element represents the altitude gain or loss between two points.
+
+Your task is to find the highest altitude reached during the trip.
+
+### Example
+
+```text
+gain = [-5,1,5,0,-7]
+
+Altitudes:
+0 → -5 → -4 → 1 → 1 → -6
+
+Highest Altitude = 1
+```
+
+Output:
+
+```text
+1
+```
+
+---
+
+## Approach: Prefix Sum
+
+The altitude at any point depends on the sum of all previous gains.
+
+### Steps
+
+1. Start from altitude `0`.
+2. Add each gain to the current altitude.
+3. Track the maximum altitude reached.
+4. Return the maximum altitude.
+
+---
+
+## Important Concepts Learned
+
+- Prefix Sum
+- Running Sum
+- Array Traversal
+- Tracking Maximum Value
+- Simulation Problems
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Single traversal of the array.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only constant extra space is used.
+
+---
+
+## Key Learning
+
+Today I learned how Prefix Sum can be used to track cumulative changes. Instead of storing all altitudes, I maintained the current altitude and updated the maximum altitude during traversal, making the solution efficient and simple.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Running Total
+- Cumulative Sum
+- Altitude Changes
+- Balance Updates
+- Continuous Gain/Loss
+
+Think:
+
+```text
+Prefix Sum
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+### Progress: 18 / 180 Days Completed 🚀
+
+**Consistency, logic building, and problem-solving — one day at a time.**

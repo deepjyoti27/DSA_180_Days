@@ -2217,3 +2217,153 @@ Prefix Sum
 ### Progress: 18 / 180 Days Completed 🚀
 
 **Consistency, logic building, and problem-solving — one day at a time.**
+
+
+# Day 19 – Find Pivot Index ⚖️
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 724
+
+**Problem Name:** Find Pivot Index
+
+**Difficulty:** Easy
+
+**Topic:** Array, Prefix Sum
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Find Pivot Index**
+
+https://leetcode.com/problems/find-pivot-index/
+
+---
+
+## Problem Understanding
+
+Given an integer array `nums`, find the leftmost index where:
+
+```text
+Sum of elements on the left
+=
+Sum of elements on the right
+```
+
+If no such index exists, return `-1`.
+
+### Example
+
+```text
+nums = [1,7,3,6,5,6]
+
+Left Sum of index 3:
+1 + 7 + 3 = 11
+
+Right Sum of index 3:
+5 + 6 = 11
+
+Output = 3
+```
+
+---
+
+## Approach: Prefix Sum
+
+Instead of calculating left and right sums repeatedly for every index:
+
+1. Find the total sum of the array.
+2. Maintain a running `leftSum`.
+3. Calculate:
+
+```text
+rightSum = totalSum - leftSum - currentElement
+```
+
+4. If:
+
+```text
+leftSum == rightSum
+```
+
+return the current index.
+
+---
+
+## Important Concepts Learned
+
+- Prefix Sum
+- Running Sum
+- Array Traversal
+- Optimizing Sum Calculations
+- Mathematical Rearrangement
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Two linear traversals.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Constant extra space.
+
+---
+
+## Key Learning
+
+Today I learned how Prefix Sum can help compare sums on both sides of an index efficiently. Instead of recalculating left and right sums for every position, I used the total sum and a running left sum to determine the right sum in constant time.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Left Sum = Right Sum
+- Balance Point
+- Middle Index
+- Running Sum
+
+Think:
+
+```text
+Prefix Sum
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+✅ Day 19: Find Pivot Index
+
+### Progress: 19 / 180 Days Completed 🚀
+
+**Prefix Sum is all about turning repeated calculations into constant-time operations.**

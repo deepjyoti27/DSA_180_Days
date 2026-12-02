@@ -2367,3 +2367,146 @@ Prefix Sum
 ### Progress: 19 / 180 Days Completed 🚀
 
 **Prefix Sum is all about turning repeated calculations into constant-time operations.**
+
+
+# Day 20 – Find the Difference of Two Arrays 🔍
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 2215
+
+**Problem Name:** Find the Difference of Two Arrays
+
+**Difficulty:** Easy
+
+**Topic:** Array, Hash Set
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Find the Difference of Two Arrays**
+
+https://leetcode.com/problems/find-the-difference-of-two-arrays/
+
+---
+
+## Problem Understanding
+
+You are given two integer arrays `nums1` and `nums2`.
+
+Return:
+
+- All distinct integers present in `nums1` but not in `nums2`.
+- All distinct integers present in `nums2` but not in `nums1`.
+
+### Example
+
+```text
+nums1 = [1,2,3]
+nums2 = [2,4,6]
+
+Distinct values in nums1 only:
+[1,3]
+
+Distinct values in nums2 only:
+[4,6]
+
+Output:
+[[1,3],[4,6]]
+```
+
+---
+
+## Approach: Hash Set
+
+Use two hash sets to store unique elements of both arrays.
+
+### Steps
+
+1. Convert both arrays into sets.
+2. Traverse the first set and find elements not present in the second set.
+3. Traverse the second set and find elements not present in the first set.
+4. Return both result arrays.
+
+---
+
+## Important Concepts Learned
+
+- Hash Set (`unordered_set`)
+- Removing Duplicates
+- Fast Lookup
+- Set Difference
+- Array Traversal
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n + m)
+```
+
+Where `n` and `m` are the lengths of the two arrays.
+
+### Space Complexity
+
+```text
+O(n + m)
+```
+
+Used for storing unique elements.
+
+---
+
+## Key Learning
+
+Today I learned how Hash Sets can simplify problems involving unique elements and membership checking. By storing elements in sets, duplicates are removed automatically, and lookups become very efficient.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Distinct Elements
+- Unique Values
+- Common Elements
+- Missing Elements
+- Difference Between Arrays
+
+Think:
+
+```text
+Hash Set
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+✅ Day 19: Find Pivot Index
+
+✅ Day 20: Find the Difference of Two Arrays
+
+### Progress: 20 / 180 Days Completed 🚀
+
+**Hash Sets are one of the easiest ways to solve uniqueness and lookup problems efficiently.**

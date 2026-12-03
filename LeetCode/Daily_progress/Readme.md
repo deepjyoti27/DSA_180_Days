@@ -2510,3 +2510,163 @@ Hash Set
 ### Progress: 20 / 180 Days Completed 🚀
 
 **Hash Sets are one of the easiest ways to solve uniqueness and lookup problems efficiently.**
+
+
+# Day 21 – Unique Number of Occurrences 📊
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 1207
+
+**Problem Name:** Unique Number of Occurrences
+
+**Difficulty:** Easy
+
+**Topic:** Array, Hash Map, Hash Set
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Unique Number of Occurrences**
+
+https://leetcode.com/problems/unique-number-of-occurrences/
+
+---
+
+## Problem Understanding
+
+Given an integer array `arr`, return:
+
+```text
+true
+```
+
+if the number of occurrences of every value is unique, otherwise return:
+
+```text
+false
+```
+
+### Example
+
+```text
+arr = [1,2,2,1,1,3]
+
+Frequency:
+
+1 → 3
+2 → 2
+3 → 1
+```
+
+All occurrence counts are different.
+
+Output:
+
+```text
+true
+```
+
+---
+
+## Approach: Hash Map + Hash Set
+
+### Step 1
+
+Count the occurrence of every element using a Hash Map.
+
+### Step 2
+
+Store the frequencies in a Hash Set.
+
+### Step 3
+
+If a frequency already exists in the set, return `false`.
+
+### Step 4
+
+If all frequencies are unique, return `true`.
+
+---
+
+## Important Concepts Learned
+
+- Hash Map (`unordered_map`)
+- Frequency Counting
+- Hash Set (`unordered_set`)
+- Duplicate Detection
+- Fast Lookup
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Single pass for counting and checking.
+
+### Space Complexity
+
+```text
+O(n)
+```
+
+Extra space for map and set.
+
+---
+
+## Key Learning
+
+Today I learned how to combine a Hash Map and Hash Set to solve frequency-based problems efficiently. The Hash Map helped count occurrences, while the Hash Set helped verify that each frequency value appeared only once.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Frequency Count
+- Occurrences
+- Count of Elements
+- Duplicate Frequency
+
+Think:
+
+```text
+Hash Map + Hash Set
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+✅ Day 19: Find Pivot Index
+
+✅ Day 20: Find the Difference of Two Arrays
+
+✅ Day 21: Unique Number of Occurrences
+
+### Progress: 21 / 180 Days Completed 🚀
+
+**Counting frequencies is one of the most common interview patterns. Hash Maps make it simple and efficient.**

@@ -2670,3 +2670,159 @@ Hash Map + Hash Set
 ### Progress: 21 / 180 Days Completed 🚀
 
 **Counting frequencies is one of the most common interview patterns. Hash Maps make it simple and efficient.**
+
+
+
+# Day 22 – Determine if Two Strings Are Close 🔤
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 1657
+
+**Problem Name:** Determine if Two Strings Are Close
+
+**Difficulty:** Medium
+
+**Topic:** Hash Map, String, Sorting, Counting
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Determine if Two Strings Are Close**
+
+https://leetcode.com/problems/determine-if-two-strings-are-close/
+
+---
+
+## Problem Understanding
+
+Two strings are considered close if one can be transformed into the other using the allowed operations.
+
+### Example
+
+```text
+word1 = "abc"
+word2 = "bca"
+```
+
+We can rearrange the characters to obtain:
+
+```text
+abc -> bca
+```
+
+Output:
+
+```text
+true
+```
+
+---
+
+## Approach: Frequency Counting + Sorting
+
+The key observation is:
+
+### Condition 1
+
+Both strings must contain the same set of characters.
+
+### Condition 2
+
+The frequency distribution of characters must be identical.
+
+To verify this:
+
+1. Count frequencies of characters in both strings.
+2. Ensure both strings contain the same characters.
+3. Sort the frequency arrays.
+4. Compare the sorted frequency arrays.
+
+If both conditions are satisfied, return `true`.
+
+---
+
+## Important Concepts Learned
+
+- Frequency Counting
+- Character Mapping
+- Sorting
+- Hashing Concepts
+- String Analysis
+- Pattern Recognition
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Where `n` is the length of the string.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only fixed-size frequency arrays are used.
+
+---
+
+## Key Learning
+
+Today I learned how to focus on what remains unchanged after a series of operations. Instead of simulating the transformations, I identified two invariants: the set of characters and the frequency distribution. Comparing these properties leads to an efficient solution.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- String Transformations
+- Character Frequencies
+- Rearrangement Operations
+- Character Swapping
+
+Think:
+
+```text
+Frequency Counting + Sorting
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+✅ Day 19: Find Pivot Index
+
+✅ Day 20: Find the Difference of Two Arrays
+
+✅ Day 21: Unique Number of Occurrences
+
+✅ Day 22: Determine if Two Strings Are Close
+
+### Progress: 22 / 180 Days Completed 🚀
+
+**Great solutions often come from identifying what cannot change rather than simulating every operation.**

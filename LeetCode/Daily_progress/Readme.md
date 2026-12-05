@@ -2826,3 +2826,144 @@ Frequency Counting + Sorting
 ### Progress: 22 / 180 Days Completed 🚀
 
 **Great solutions often come from identifying what cannot change rather than simulating every operation.**
+
+
+# Day 23 – Equal Row and Column Pairs 🔲
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 2352
+
+**Problem Name:** Equal Row and Column Pairs
+
+**Difficulty:** Medium
+
+**Topic:** Matrix, Hash Map, Array
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Equal Row and Column Pairs**
+
+https://leetcode.com/problems/equal-row-and-column-pairs/
+
+---
+
+## Problem Understanding
+
+Given an `n × n` matrix `grid`, count the number of pairs `(row, column)` such that the row and column contain exactly the same values in the same order.
+
+### Example
+
+```text
+Row 2 = [2,7,7]
+
+Column 1 = [2,7,7]
+```
+
+They are equal.
+
+Therefore:
+
+```text
+Answer = 1
+```
+
+---
+
+## Approach: Hash Map
+
+### Steps
+
+1. Store every row in a map with its frequency.
+2. Build each column as a vector.
+3. Check whether the column exists in the map.
+4. Add its frequency to the answer.
+
+---
+
+## Important Concepts Learned
+
+- Matrix Traversal
+- Hash Map
+- Frequency Counting
+- Row and Column Construction
+- Vector Comparison
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n²)
+```
+
+Rows and columns are processed once.
+
+### Space Complexity
+
+```text
+O(n²)
+```
+
+Used for storing rows.
+
+---
+
+## Key Learning
+
+Today I learned how to compare rows and columns efficiently by converting both into the same representation and storing rows in a Hash Map. This avoids repeatedly comparing every row with every column and helps reduce complexity significantly.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Matrix Comparison
+- Row vs Column
+- Duplicate Patterns
+- Frequency Storage
+
+Think:
+
+```text
+Hash Map + Matrix Traversal
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 13: Max Number of K-Sum Pairs
+
+✅ Day 14: Maximum Average Subarray I
+
+✅ Day 15: Maximum Number of Vowels in a Substring of Given Length
+
+✅ Day 16: Max Consecutive Ones III
+
+✅ Day 17: Longest Subarray of 1's After Deleting One Element
+
+✅ Day 18: Find the Highest Altitude
+
+✅ Day 19: Find Pivot Index
+
+✅ Day 20: Find the Difference of Two Arrays
+
+✅ Day 21: Unique Number of Occurrences
+
+✅ Day 22: Determine if Two Strings Are Close
+
+✅ Day 23: Equal Row and Column Pairs
+
+### Progress: 23 / 180 Days Completed 🚀
+
+**Rows and columns may look different in a matrix, but converting them into the same structure often reveals a much simpler solution.**

@@ -2967,3 +2967,135 @@ Hash Map + Matrix Traversal
 ### Progress: 23 / 180 Days Completed 🚀
 
 **Rows and columns may look different in a matrix, but converting them into the same structure often reveals a much simpler solution.**
+
+
+
+# sDay 24 – Removing Stars From a String ⭐
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 2390
+
+**Problem Name:** Removing Stars From a String
+
+**Difficulty:** Medium
+
+**Topic:** String, Stack
+
+**Language:** C\+\+
+
+---
+
+## Problem Link
+
+**LeetCode – Removing Stars From a String**
+
+[https://leetcode.com/problems/removing\-stars\-from\-a\-string/](https://leetcode.com/problems/removing-stars-from-a-string/)
+
+---
+
+## Problem Understanding
+
+You are given a string containing lowercase letters and stars \*.
+
+Whenever a star appears:
+
+- Remove the star.
+- Remove the closest non\-star character to its left.
+
+Return the final string after all removals.
+
+### Example
+
+Input:
+
+"leet\*\*cod\*e"
+
+Output:
+
+"lecoe"
+
+---
+
+## Approach: Stack
+
+The most recent character before a star is always removed.
+
+This follows:
+
+Last In First Out (LIFO)
+
+which is exactly how a Stack works.
+
+### Steps
+
+1. Traverse the string.
+2. If the character is not a star, push it into the stack.
+3. If the character is a star, remove the top character from the stack.
+4. Return the remaining characters.
+
+---
+
+## Important Concepts Learned
+
+- Stack
+- LIFO Principle
+- String Traversal
+- Character Processing
+- Simulation Problems
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+O(n)
+
+Each character is processed once.
+
+### Space Complexity
+
+O(n)
+
+The stack may store all characters.
+
+---
+
+## Key Learning
+
+Today I learned how Stack can be used to solve removal problems efficiently. Whenever the latest inserted element needs to be removed, Stack becomes a natural choice because of its Last In First Out behavior.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Undo Operation
+- Remove Previous Character
+- Backspace
+- Recent Element Removal
+
+Think:
+
+Stack
+
+---
+
+## 180\-Day Challenge Progress
+
+✅ Day 21: Unique Number of Occurrences
+
+✅ Day 22: Determine if Two Strings Are Close
+
+✅ Day 23: Equal Row and Column Pairs
+
+✅ Day 24: Removing Stars From a String
+
+### Progress: 24 / 180 Days Completed 🚀
+
+**Stacks are excellent whenever the most recent item needs to be processed or removed first.**
+

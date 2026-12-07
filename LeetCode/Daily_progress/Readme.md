@@ -3099,3 +3099,127 @@ Stack
 
 **Stacks are excellent whenever the most recent item needs to be processed or removed first.**
 
+
+
+# Day 25 – Asteroid Collision ☄️
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 735
+
+**Problem Name:** Asteroid Collision
+
+**Difficulty:** Medium
+
+**Topic:** Array, Stack, Simulation
+
+**Language:** C\+\+
+
+---
+
+## Problem Link
+
+**LeetCode – Asteroid Collision**
+
+[https://leetcode.com/problems/asteroid\-collision/](https://leetcode.com/problems/asteroid-collision/)
+
+---
+
+## Problem Understanding
+
+You are given an array of asteroids.
+
+- Positive values move right.
+- Negative values move left.
+
+When two asteroids moving in opposite directions meet:
+
+- Smaller asteroid explodes.
+- Equal\-sized asteroids both explode.
+- Larger asteroid survives.
+
+Return the final state after all collisions.
+
+---
+
+## Approach: Stack
+
+Use a stack to store surviving asteroids.
+
+### Steps
+
+1. Traverse the array.
+2. Push asteroids moving safely.
+3. When a left\-moving asteroid meets a right\-moving asteroid at the top of the stack, simulate collisions.
+4. Continue until: 
+    - One asteroid survives, or
+    - Both are destroyed.
+5. Return the stack.
+
+---
+
+## Important Concepts Learned
+
+- Stack
+- Simulation
+- Collision Handling
+- While\-loop Processing
+- Conditional Logic
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+O(n)
+
+Each asteroid is pushed and popped at most once.
+
+### Space Complexity
+
+O(n)
+
+Used by the stack.
+
+---
+
+## Key Learning
+
+Today I learned how Stack can be used to simulate collisions efficiently. Since a new asteroid only interacts with the most recent surviving asteroid, Stack naturally models the collision process.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Collision
+- Undo
+- Recent Element Interaction
+- Removal of Previous Elements
+
+Think:
+
+Stack
+
+---
+
+## 180\-Day Challenge Progress
+
+✅ Day 21: Unique Number of Occurrences
+
+✅ Day 22: Determine if Two Strings Are Close
+
+✅ Day 23: Equal Row and Column Pairs
+
+✅ Day 24: Removing Stars From a String
+
+✅ Day 25: Asteroid Collision
+
+### Progress: 25 / 180 Days Completed 🚀
+
+**Stacks shine whenever the current element interacts with the most recently processed element.**
+

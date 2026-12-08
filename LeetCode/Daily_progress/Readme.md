@@ -3223,3 +3223,141 @@ Stack
 
 **Stacks shine whenever the current element interacts with the most recently processed element.**
 
+
+
+# Day 26 – Decode String 🔓
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 394
+
+**Problem Name:** Decode String
+
+**Difficulty:** Medium
+
+**Topic:** String, Stack
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Decode String**
+
+https://leetcode.com/problems/decode-string/
+
+---
+
+## Problem Understanding
+
+You are given an encoded string following the pattern:
+
+```text
+k[encoded_string]
+```
+
+where `encoded_string` is repeated exactly `k` times.
+
+### Example
+
+```text
+Input:
+3[a2[c]]
+
+Output:
+accaccacc
+```
+
+---
+
+## Approach: Stack
+
+Whenever we encounter:
+
+```text
+[
+```
+
+we save:
+
+- Current string
+- Current repeat count
+
+Whenever we encounter:
+
+```text
+]
+```
+
+we:
+
+- Retrieve the saved string
+- Retrieve the repeat count
+- Repeat the current decoded string
+- Append it to the previous string
+
+---
+
+## Important Concepts Learned
+
+- Stack
+- Nested Structures
+- String Building
+- Multi-digit Number Handling
+- Simulation
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n + decoded_length)
+```
+
+### Space Complexity
+
+```text
+O(n)
+```
+
+---
+
+## Key Learning
+
+Today I learned how stacks help manage nested expressions. Instead of decoding everything at once, I saved the current state before entering brackets and restored it when leaving them. This makes handling nested encodings straightforward.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Nested Brackets
+- Nested Expressions
+- Recursive Structure
+- Need to Remember Previous State
+
+Think:
+
+```text
+Stack
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 24: Removing Stars From a String
+
+✅ Day 25: Asteroid Collision
+
+✅ Day 26: Decode String
+
+### Progress: 26 / 180 Days Completed 🚀
+
+**Stacks are not only for removing items. They are also excellent for handling nested structures and remembering previous states.**

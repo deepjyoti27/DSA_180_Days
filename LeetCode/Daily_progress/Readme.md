@@ -3361,3 +3361,201 @@ Stack
 ### Progress: 26 / 180 Days Completed 🚀
 
 **Stacks are not only for removing items. They are also excellent for handling nested structures and remembering previous states.**
+
+
+
+# Day 27 – Number of Recent Calls 📞
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 933
+
+**Problem Name:** Number of Recent Calls
+
+**Difficulty:** Easy
+
+**Topic:** Queue, Data Stream
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Number of Recent Calls**
+
+https://leetcode.com/problems/number-of-recent-calls/
+
+---
+
+## Problem Understanding
+
+You are implementing a `RecentCounter` class.
+
+For each request at time `t`, return the number of requests that occurred within the inclusive range:
+
+```text
+[t - 3000, t]
+```
+
+### Example
+
+```text
+ping(1)    -> 1
+ping(100)  -> 2
+ping(3001) -> 3
+ping(3002) -> 3
+```
+
+Explanation:
+
+For:
+
+```text
+ping(3002)
+```
+
+Valid range:
+
+```text
+[2, 3002]
+```
+
+Request `1` is outside this range, so it is removed.
+
+Remaining requests:
+
+```text
+[100, 3001, 3002]
+```
+
+Count:
+
+```text
+3
+```
+
+---
+
+## Approach: Queue
+
+Since requests arrive in increasing order of time:
+
+```text
+Oldest Request → Front
+Newest Request → Back
+```
+
+We can use a Queue.
+
+### Steps
+
+1. Add the current request time into the queue.
+2. Remove all requests older than `t - 3000`.
+3. Return the size of the queue.
+
+---
+
+## Logic
+
+For every incoming request:
+
+```cpp
+q.push(t);
+```
+
+Store it.
+
+---
+
+Remove outdated requests:
+
+```cpp
+while(q.front() < t - 3000)
+```
+
+These requests are no longer inside the valid time window.
+
+---
+
+Return:
+
+```cpp
+q.size();
+```
+
+because the queue now contains only valid requests.
+
+---
+
+## Important Concepts Learned
+
+- Queue
+- FIFO (First In First Out)
+- Sliding Time Window
+- Data Stream Processing
+- Maintaining Recent Elements
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Overall, each request enters and leaves the queue at most once.
+
+### Space Complexity
+
+```text
+O(n)
+```
+
+The queue stores recent requests.
+
+---
+
+## Key Learning
+
+Today I learned how to process a stream of incoming data using a Queue. Since requests arrive in sorted order of time, Queue allows efficient removal of outdated requests and maintenance of the current valid time range.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Recent Requests
+- Last K Seconds
+- Last K Minutes
+- Sliding Time Window
+- Stream of Events
+
+Think:
+
+```text
+Queue
+```
+
+Because old elements are removed from the front while new elements are added to the back.
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 24: Removing Stars From a String
+
+✅ Day 25: Asteroid Collision
+
+✅ Day 26: Decode String
+
+✅ Day 27: Number of Recent Calls
+
+### Progress: 27 / 180 Days Completed 🚀
+
+**Queues are perfect for processing events in the order they arrive and removing outdated information efficiently.**

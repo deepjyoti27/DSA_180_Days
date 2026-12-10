@@ -3559,3 +3559,140 @@ Because old elements are removed from the front while new elements are added to 
 ### Progress: 27 / 180 Days Completed 🚀
 
 **Queues are perfect for processing events in the order they arrive and removing outdated information efficiently.**
+
+
+
+# Day 28 – Dota2 Senate 🏛️
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 649
+
+**Problem Name:** Dota2 Senate
+
+**Difficulty:** Medium
+
+**Topic:** Queue, Greedy, Simulation
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Dota2 Senate**
+
+https://leetcode.com/problems/dota2-senate/
+
+---
+
+## Problem Understanding
+
+The senate contains two parties:
+
+```text
+R = Radiant
+D = Dire
+```
+
+Each senator can ban one senator from the opposite party.
+
+The process continues until only one party remains.
+
+Return:
+
+```text
+"Radiant"
+```
+
+or
+
+```text
+"Dire"
+```
+
+depending on the winner.
+
+---
+
+## Approach: Queue Simulation
+
+Store the indices of Radiant and Dire senators separately.
+
+### Steps
+
+1. Put all Radiant indices into one queue.
+2. Put all Dire indices into another queue.
+3. Compare the front senators.
+4. The senator with the smaller index acts first and bans the opponent.
+5. Reinsert the winning senator with index `currentIndex + n`.
+6. Continue until one queue becomes empty.
+
+---
+
+## Important Concepts Learned
+
+- Queue
+- FIFO Principle
+- Greedy Strategy
+- Simulation
+- Index-Based Processing
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+### Space Complexity
+
+```text
+O(n)
+```
+
+---
+
+## Key Learning
+
+Today I learned how Queue can simulate turn-based processes. Instead of removing senators directly from the string, I tracked their positions and repeatedly allowed the earlier senator to ban the later senator.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Turn-Based Processing
+- Voting Systems
+- Simulation
+- First Come First Serve
+
+Think:
+
+```text
+Queue
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 24: Removing Stars From a String
+
+✅ Day 25: Asteroid Collision
+
+✅ Day 26: Decode String
+
+✅ Day 27: Number of Recent Calls
+
+✅ Day 28: Dota2 Senate
+
+### Progress: 28 / 180 Days Completed 🚀
+
+**Queues help simulate real-world processes where order matters more than values.**

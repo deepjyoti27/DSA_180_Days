@@ -3696,3 +3696,145 @@ Queue
 ### Progress: 28 / 180 Days Completed 🚀
 
 **Queues help simulate real-world processes where order matters more than values.**
+
+
+# Day 29 – Delete the Middle Node of a Linked List 🔗
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 2095
+
+**Problem Name:** Delete the Middle Node of a Linked List
+
+**Difficulty:** Medium
+
+**Topic:** Linked List, Fast & Slow Pointers
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Delete the Middle Node of a Linked List**
+
+https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/
+
+---
+
+## Problem Understanding
+
+Given the head of a linked list, delete the middle node and return the modified list.
+
+For a list of size `n`, the middle node is located at:
+
+```text
+⌊n / 2⌋
+```
+
+using zero-based indexing.
+
+### Example
+
+```text
+1 → 3 → 4 → 7 → 1 → 2 → 6
+```
+
+Middle node:
+
+```text
+7
+```
+
+Output:
+
+```text
+1 → 3 → 4 → 1 → 2 → 6
+```
+
+---
+
+## Approach: Fast and Slow Pointers
+
+Use:
+
+- Slow Pointer → moves 1 step.
+- Fast Pointer → moves 2 steps.
+- Previous Pointer → tracks node before slow.
+
+When fast reaches the end:
+
+```text
+Slow reaches the middle.
+```
+
+Then remove the middle node.
+
+---
+
+## Important Concepts Learned
+
+- Linked List Traversal
+- Slow and Fast Pointer Technique
+- Node Deletion
+- Pointer Manipulation
+- One-Pass Solution
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Only one traversal is required.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+No extra memory is used.
+
+---
+
+## Key Learning
+
+Today I learned one of the most important Linked List patterns: Fast and Slow Pointers. By moving one pointer twice as fast as the other, I can efficiently locate the middle node without calculating the length of the list first.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Middle Node
+- Cycle Detection
+- Halfway Point
+- Linked List Traversal
+
+Think:
+
+```text
+Fast & Slow Pointers
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 27: Number of Recent Calls
+
+✅ Day 28: Dota2 Senate
+
+✅ Day 29: Delete the Middle Node of a Linked List
+
+### Progress: 29 / 180 Days Completed 🚀
+
+**Fast and Slow Pointers are one of the most powerful linked list patterns and appear frequently in coding interviews.**

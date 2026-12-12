@@ -3838,3 +3838,139 @@ Fast & Slow Pointers
 ### Progress: 29 / 180 Days Completed 🚀
 
 **Fast and Slow Pointers are one of the most powerful linked list patterns and appear frequently in coding interviews.**
+
+
+
+# Day 30 – Odd Even Linked List 🔗
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 328
+
+**Problem Name:** Odd Even Linked List
+
+**Difficulty:** Medium
+
+**Topic:** Linked List, Two Pointers
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Odd Even Linked List**
+
+https://leetcode.com/problems/odd-even-linked-list/
+
+---
+
+## Problem Understanding
+
+Given a singly linked list, group all nodes that are at odd positions together followed by all nodes that are at even positions.
+
+The relative order inside both groups must remain unchanged.
+
+### Example
+
+```text
+Input:
+1 → 2 → 3 → 4 → 5
+
+Output:
+1 → 3 → 5 → 2 → 4
+```
+
+Important:
+
+```text
+Odd/Even refers to positions, not values.
+```
+
+---
+
+## Approach: Two Pointers
+
+Maintain:
+
+- Odd pointer
+- Even pointer
+- Head of even list
+
+### Steps
+
+1. Build odd-position chain.
+2. Build even-position chain.
+3. Connect odd chain with even chain.
+4. Return head.
+
+---
+
+## Important Concepts Learned
+
+- Linked List Manipulation
+- Two Pointers
+- In-Place Rearrangement
+- Pointer Rewiring
+- List Splitting
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Single traversal.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+No extra data structures.
+
+---
+
+## Key Learning
+
+Today I learned how to split a linked list into two separate chains and reconnect them efficiently. Instead of creating a new list, I modified the next pointers in-place while preserving the original order of odd and even positioned nodes.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Rearrange Linked List
+- Group Nodes
+- Maintain Relative Order
+- In-Place Modification
+
+Think:
+
+```text
+Pointer Manipulation
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 27: Number of Recent Calls
+
+✅ Day 28: Dota2 Senate
+
+✅ Day 29: Delete the Middle Node of a Linked List
+
+✅ Day 30: Odd Even Linked List
+
+### Progress: 30 / 180 Days Completed 🚀
+
+**Linked List problems become easy once you focus on changing pointers rather than changing values.**

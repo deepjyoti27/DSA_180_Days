@@ -3974,3 +3974,128 @@ Pointer Manipulation
 ### Progress: 30 / 180 Days Completed 🚀
 
 **Linked List problems become easy once you focus on changing pointers rather than changing values.**
+# Day 31 – Reverse Linked List 🔄
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 206
+
+**Problem Name:** Reverse Linked List
+
+**Difficulty:** Easy
+
+**Topic:** Linked List, Pointer Manipulation
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Reverse Linked List**
+
+https://leetcode.com/problems/reverse-linked-list/
+
+---
+
+## Problem Understanding
+
+Given the head of a singly linked list, reverse the list and return the new head.
+
+### Example
+
+```text
+Input:
+1 → 2 → 3 → 4 → 5
+
+Output:
+5 → 4 → 3 → 2 → 1
+```
+
+---
+
+## Approach: Three Pointers
+
+Use:
+
+- prev
+- curr
+- nextNode
+
+### Steps
+
+1. Save the next node.
+2. Reverse the current link.
+3. Move pointers forward.
+4. Repeat until the list ends.
+5. Return `prev`.
+
+---
+
+## Important Concepts Learned
+
+- Linked List Traversal
+- Pointer Manipulation
+- In-Place Reversal
+- Iterative Approach
+- Three Pointer Technique
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+Each node is visited once.
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only constant extra memory is used.
+
+---
+
+## Key Learning
+
+Today I learned one of the most important linked list operations: reversing a list in-place. The key insight is to save the next node before reversing the current pointer, ensuring that no part of the list is lost during traversal.
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+- Reverse List
+- Reverse Part of List
+- Reverse in Groups
+- Linked List Rearrangement
+
+Think:
+
+```text
+Three Pointers
+(prev, curr, next)
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 29: Delete the Middle Node of a Linked List
+
+✅ Day 30: Odd Even Linked List
+
+✅ Day 31: Reverse Linked List
+
+### Progress: 31 / 180 Days Completed 🚀
+
+**Mastering pointer manipulation is the key to becoming strong at Linked List problems.**

@@ -4099,3 +4099,362 @@ Three Pointers
 ### Progress: 31 / 180 Days Completed 🚀
 
 **Mastering pointer manipulation is the key to becoming strong at Linked List problems.**
+
+# Day 32 – Maximum Twin Sum of a Linked List 👯‍♂️
+
+## Problem Details
+
+**Platform:** LeetCode
+
+**Problem Number:** 2130
+
+**Problem Name:** Maximum Twin Sum of a Linked List
+
+**Difficulty:** Medium
+
+**Topic:** Linked List, Two Pointers, Reverse Linked List
+
+**Language:** C++
+
+---
+
+## Problem Link
+
+**LeetCode – Maximum Twin Sum of a Linked List**
+
+https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/
+
+---
+
+## Problem Statement
+
+You are given the head of a linked list of even length.
+
+For a linked list of size `n`, the twin of node `i` is:
+
+```text
+(n - 1 - i)
+```
+
+The twin sum is:
+
+```text
+node(i) + node(n-1-i)
+```
+
+Return the maximum twin sum of the linked list.
+
+---
+
+## Example
+
+### Input
+
+```text
+5 → 4 → 2 → 1
+```
+
+### Twin Pairs
+
+```text
+5 + 1 = 6
+
+4 + 2 = 6
+```
+
+### Output
+
+```text
+6
+```
+
+---
+
+## Intuition
+
+The problem asks us to find:
+
+```text
+First Node + Last Node
+
+Second Node + Second Last Node
+
+Third Node + Third Last Node
+```
+
+However, a linked list only allows traversal in the forward direction.
+
+To efficiently find the twin nodes:
+
+1. Find the middle of the linked list.
+2. Reverse the second half.
+3. Compare nodes from the first half and reversed second half.
+4. Calculate the maximum twin sum.
+
+---
+
+## Approach
+
+### Step 1: Find Middle
+
+Use the Fast and Slow Pointer technique.
+
+```text
+Slow Pointer → moves 1 step
+
+Fast Pointer → moves 2 steps
+```
+
+When fast reaches the end:
+
+```text
+Slow reaches the middle.
+```
+
+---
+
+### Step 2: Reverse the Second Half
+
+Example:
+
+```text
+Original:
+
+5 → 4 → 2 → 1
+```
+
+Second half:
+
+```text
+2 → 1
+```
+
+After reversing:
+
+```text
+1 → 2
+```
+
+Now twin nodes become aligned.
+
+---
+
+### Step 3: Calculate Twin Sum
+
+Compare:
+
+```text
+5 ↔ 1
+
+4 ↔ 2
+```
+
+Compute:
+
+```text
+5 + 1 = 6
+
+4 + 2 = 6
+```
+
+Store the maximum value.
+
+---
+
+## Algorithm
+
+1. Find the middle node.
+2. Reverse the second half of the linked list.
+3. Traverse both halves simultaneously.
+4. Compute twin sums.
+5. Return the maximum twin sum.
+
+---
+
+## C++ Solution
+
+```cpp
+class Solution {
+public:
+
+    ListNode* reverse(ListNode* head) {
+
+        ListNode* prev = nullptr;
+        ListNode* curr = head;
+
+        while(curr) {
+
+            ListNode* nextNode = curr->next;
+
+            curr->next = prev;
+
+            prev = curr;
+            curr = nextNode;
+        }
+
+        return prev;
+    }
+
+    int pairSum(ListNode* head) {
+
+        ListNode* slow = head;
+        ListNode* fast = head;
+
+        while(fast && fast->next) {
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+
+        ListNode* secondHalf = reverse(slow);
+
+        int ans = 0;
+
+        while(secondHalf) {
+
+            ans = max(ans, head->val + secondHalf->val);
+
+            head = head->next;
+            secondHalf = secondHalf->next;
+        }
+
+        return ans;
+    }
+};
+```
+
+---
+
+## Dry Run
+
+### Input
+
+```text
+4 → 2 → 2 → 3
+```
+
+### Find Middle
+
+```text
+Slow points to third node (2)
+```
+
+### Reverse Second Half
+
+```text
+2 → 3
+
+becomes
+
+3 → 2
+```
+
+### Compare
+
+```text
+4 + 3 = 7
+
+2 + 2 = 4
+```
+
+Maximum:
+
+```text
+7
+```
+
+### Output
+
+```text
+7
+```
+
+---
+
+## Complexity Analysis
+
+### Time Complexity
+
+```text
+O(n)
+```
+
+- Find middle → O(n)
+- Reverse second half → O(n)
+- Calculate twin sums → O(n)
+
+Overall:
+
+```text
+O(n)
+```
+
+---
+
+### Space Complexity
+
+```text
+O(1)
+```
+
+Only pointers are used.
+
+---
+
+## Key Learning
+
+Today I learned how multiple Linked List patterns can be combined to solve a more advanced problem.
+
+The solution uses:
+
+```text
+Fast & Slow Pointer
++
+Reverse Linked List
++
+Two Pointer Traversal
+```
+
+This is an important interview pattern because it appears in several linked list questions such as:
+
+- Palindrome Linked List
+- Reorder List
+- Twin Sum Problems
+- Reverse Second Half Problems
+
+---
+
+## Interview Pattern Learned
+
+Whenever you see:
+
+```text
+First Node with Last Node
+Second Node with Second Last Node
+Front vs Back Comparison
+```
+
+Think:
+
+```text
+Find Middle
+↓
+Reverse Second Half
+↓
+Compare Both Halves
+```
+
+---
+
+## 180-Day Challenge Progress
+
+✅ Day 29: Delete the Middle Node of a Linked List
+
+✅ Day 30: Odd Even Linked List
+
+✅ Day 31: Reverse Linked List
+
+✅ Day 32: Maximum Twin Sum of a Linked List
+
+### Progress: 32 / 180 Days Completed 🚀
+
+**Combining multiple linked-list patterns is the key to solving medium and hard interview questions efficiently.**
